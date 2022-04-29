@@ -1,0 +1,1 @@
+Please see this page for more info on this project: [My blog post](https://david.webook.club/2022/04/28/playing-videos-with-a-ti-84-ce/)
